@@ -58,7 +58,7 @@
     "follow": true
   },
   "home": {
-    "ticker": true,
+    "ticker": false,
     "project": true,
     "latest": true,
     "redraws": true,
